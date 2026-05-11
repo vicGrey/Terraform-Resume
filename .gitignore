@@ -1,0 +1,10 @@
+# Terraform directories and files
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.backup
+*.tfvars
+crash.log
+
+# Lambda zip files (generated automatically)
+*.zip
