@@ -7,6 +7,13 @@ terraform {
   }
 
   required_version = ">= 1.2"
+  backend "s3" {
+    bucket       = "okoroafor-terraform-state"
+    key          = "resume/terraform.tfstate"
+    region       = "us-east-1"
+    use_lockfile = true
+    encrypt      = true
+  }
 }
 
 provider "aws" {
